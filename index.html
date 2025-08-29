@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💞 Para Ti</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Para una cosita Linda</h1>
+    </header>
+
+    <div class="hearts-background"></div>
+
+    <!-- Reproductor de audio oculto -->
+    <audio id="background-music" loop>
+      <source src="yellow.mp3" type="audio/mpeg">
+      Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <!-- Botón de control de música -->
+    <button id="music-control" class="music-control paused">
+      <i class="fas fa-music"></i>
+      <span class="play-icon"><i class="fas fa-play"></i></span>
+      <span class="pause-icon"><i class="fas fa-pause"></i></span>
+    </button>
+
+    <main class="main-content">
+      <!-- Imagen de carta para hacer clic -->
+      <div class="letter-image-container">
+        <div class="letter-image">
+          <div class="envelope"></div>
+          <div class="paper"></div>
+        </div>
+        <p class="click-instruction">Haz clic en la carta</p>
+      </div>
+
+      <!-- Carta (oculta inicialmente) -->
+      <div id="letterModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <div class="letter-content">
+            <h3>Mi hermosaaa,</h3>
+            <p>Quería pasar a recordarte lo especial que eres para mí y lo mucho que me haces feliz.
+              Eres una cosita que me da mucha paz, y quiero empezar diciendo que ha sido muy lindo
+              cómo todo ha ido fluyendo de una manera tan bonita.</p>
+            <p>Eres una persona increíble, cariñosa, tierna, inteligente… (también abrazable y besable). 
+              Cada momento contigo se siente lindo, te juro que me olvido de todo cuando nos reimos juntas, 
+              vemos pelis o simplemente estamos abrazadas conversando. Pensar en todo lo que hemos compartido
+              durante todo este tiempo, nuestro primer mes, me hace sentir muy afortunada de tenerte y feliz. Sabes me hace bien pensar en todo lo que 
+              aún nos queda por compartir, me gusta todo lo que estamos construyendo uns relación tan bonita y sana.</p>
+            <p>Gracias por ser como eres, por todo lo que me brindas, por dejarme entrar en tu vida y permitirme conocerte, que hermosa persona que eres.</p>
+            <p>Quiero que sepas que me importas muchísimo y que siempre estaré a tu lado. En los momentos difíciles, en las cosas que no te gusten de ti misma,
+               quiero que recuerdes que para mí eres increíble tal y como eres, y que siempre te apoyaré y te querré.</p> 
+             <p> Este primer mes ha sido muy especial, y estoy segura de que solo es el comienzo de muchos más momentos lindos que podremos compartir juntas.</p>
+            <p>Te quiero mucho ❤️</p>
+            <p class="signature">Alguien muy especial...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cosas que amo -->
+      <section class="section">
+        <h2>Cosas que me gusta de ti</h2>
+        <div class="things-container">
+          <div class="thing-card">Tu sonrisa</div>
+          <div class="thing-card">Tu forma de ser</div>
+          <div class="thing-card">Tus abrazos</div>
+          <div class="thing-card"> Tu sentido del humor</div>
+          <div class="thing-card">Tu manera de cuidar</div>
+          <div class="thing-card">Tu compañía</div>
+        </div>
+      </section>
+
+      <!-- Notitas -->
+      <section class="section">
+        <h2>Notitas para una cosita hermosaaaa</h2>
+        <div class="notes-container">
+          <div class="note" style="--rotation: -3deg"><p>Eres lo mas bonito que tengo, quedate por mucho tiempo</p></div>
+          <div class="note" style="--rotation: 2deg"><p>Cada momento que compartimos es tan especial y lindo para mi </p></div>
+          <div class="note" style="--rotation: -1deg"><p>Gracias por ser tú y hacerme muy, muy feliz</p></div>
+          <div class="note" style="--rotation: 3deg"><p>Tus abrazos son mi lugar seguro.</p></div>
+          <div class="note" style="--rotation: 3deg"><p>Gracias por hacerme sentir querida</p></div>
+          <div class="note" style="--rotation: 2deg"><p>Tu felicidad es importante para mí, porfa nunca lo olvides</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Te Quieroooo! 🥰❤️</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
